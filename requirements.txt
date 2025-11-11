@@ -1,0 +1,7 @@
+transformers
+diffusers
+accelerate
+safetensors
+fpdf
+pillow
+torch
